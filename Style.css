@@ -65,10 +65,14 @@ p {
 }
 
 /* Header og navigation */
+
+
+
 header {
     background-color: var(--dark-blue);
     color: var(--white);
 }
+
 .navbar {
     display: flex;
     align-items: center;
@@ -76,6 +80,7 @@ header {
     padding: 15px 4%;
     gap: 20px;
 }
+
 .logo {
     width: 100px;
     height: 65px;
@@ -83,22 +88,40 @@ header {
     align-items: center;
     justify-content: center;
 }
+
 .nav-links {
     display: flex;
     align-items: center;
     gap: 40px;
     list-style: none;
 }
+
+/* Navigation */
 .nav-links a {
     font-weight: 600;
+    color: var(--white);
 }
+
+/* Hover-effekt - turkis */
 .nav-links a:hover {
     color: var(--turquoise);
 }
+
+/* Aktiv side - gul */
+.nav-links a.active {
+    color: var(--yellow);
+}
+
+/* Hover på aktiv side - stadig turkis */
+.nav-links a.active:hover {
+    color: var(--turquoise);
+}
+
 .nav-icons {
     display: flex;
     gap: 20px;
 }
+
 .nav-icons button {
     background: none;
     border: none;
@@ -113,17 +136,21 @@ header {
     text-align: center;
     font-weight: 700;
 }
+
 .btn-yellow {
     background-color: var(--yellow);
     color: var(--dark-blue);
 }
+
 .btn-blue {
     background-color: var(--dark-blue);
     color: var(--white);
 }
+
 .btn:hover {
     opacity: 0.85;
 }
+
 
 /* Hero */
 .hero {
