@@ -1,0 +1,1177 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+/* Farver og variabler */
+:root {
+    --dark-blue: #073B4C;
+    --turquoise: #00A8B5;
+    --light-blue: #90E0EF;
+    --yellow: #FFB703;
+    --white: #FFFFFF;
+}
+
+/* Grundindstillinger */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--light-blue);
+    color: var(--dark-blue);
+    font-size: 16px;
+    font-weight: 400;
+}
+img {
+    width: 100%;
+    display: block;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Typografi */
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+h3 {
+    font-size: 20px;
+    font-weight: 400;
+}
+h4 {
+    font-size: 16px;
+    font-weight: 700;
+}
+p {
+    line-height: 1.5;
+}
+
+/* Grid og layout */
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header og navigation */
+header {
+    background-color: var(--dark-blue);
+    color: var(--white);
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 4%;
+    gap: 20px;
+}
+.logo {
+    width: 100px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+}
+.nav-links a {
+    font-weight: 600;
+}
+.nav-links a:hover {
+    color: var(--turquoise);
+}
+.nav-icons {
+    display: flex;
+    gap: 20px;
+}
+.nav-icons button {
+    background: none;
+    border: none;
+    color: var(--turquoise);
+}
+
+/* Knapper */
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 700;
+}
+.btn-yellow {
+    background-color: var(--yellow);
+    color: var(--dark-blue);
+}
+.btn-blue {
+    background-color: var(--dark-blue);
+    color: var(--white);
+}
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Hero */
+.hero {
+    min-height: 550px;
+    background-color: #9BAFB5;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+}
+.hero-content {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.hero-content p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* Forside */
+.frontpage-info {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+    gap: 30px;
+    margin-top: 80px;
+    margin-bottom: 100px;
+}
+.news h2 {
+    margin-bottom: 15px;
+}
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.news-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.image-placeholder {
+    height: 200px;
+    background-color: #C8D6DB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.news-content {
+    padding: 20px;
+}
+.news-content p {
+    margin: 15px 0;
+}
+.news-content a {
+    color: var(--dark-blue);
+    font-weight: 700;
+}
+.job-accordion {
+    background-color: var(--yellow);
+    border-radius: 8px;
+    margin-top: 20px;
+    padding: 15px 20px;
+}
+.job-accordion summary {
+    cursor: pointer;
+    font-weight: 700;
+}
+.job-accordion p {
+    padding-top: 15px;
+}
+.opening-hours {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 15px;
+    margin-top: 55px;
+}
+.opening-hours h3 {
+    color: var(--turquoise);
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 5px;
+}
+.opening-hours table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.opening-hours td {
+    padding: 14px 0;
+    font-size: 16px;
+}
+.opening-hours td:last-child {
+    text-align: right;
+}
+.opening-hours p {
+    font-size: 16px;
+    text-align: center;
+    line-height: 1.3;
+}
+.target-groups {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+.target-card {
+    min-height: 240px;
+    background-color: #9BAFB5;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-align: center;
+}
+.target-card h3 {
+    font-weight: 700;
+}
+.target-card:hover {
+    opacity: 0.85;
+}
+.frontpage-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 70px;
+    margin-bottom: 200px;
+}
+/* Besøg os */
+.visit-hero .hero-content p {
+    max-width: 700px;
+}
+.visit-contact {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.visit-contact h2 {
+    margin-bottom: 10px;
+}
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+.contact-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.contact-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 10px;
+    color: var(--turquoise);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contact-card h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.contact-card p {
+    font-size: 16px;
+}
+.contact-card:hover {
+    background-color: #F2F9FA;
+}
+.contact-note {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.parking-section {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 100px;
+}
+.parking-content h2 {
+    margin-bottom: 15px;
+}
+.parking-content p {
+    margin-bottom: 25px;
+}
+.parking-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.parking-icon {
+    width: 50px;
+    height: 50px;
+    color: var(--turquoise);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.parking-item h3 {
+    font-weight: 600;
+}
+.parking-images {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+.parking-image {
+    width: 100%;
+    height: 220px;
+    background-color: #9BAFB5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lost-property {
+    margin-bottom: 40px;
+}
+.lost-property h2 {
+    margin-bottom: 25px;
+}
+.lost-gallery {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 0 0 15px;
+}
+.lost-image {
+    flex: 0 0 220px;
+    height: 200px;
+    background-color: #9BAFB5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lost-contact {
+    margin-bottom: 120px;
+}
+.lost-contact h2 {
+    margin-bottom: 15px;
+}
+.lost-contact > p {
+    max-width: 550px;
+}
+.lost-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto 0;
+}
+.lost-form label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+.lost-form input,
+.lost-form textarea {
+    width: 100%;
+    background-color: var(--dark-blue);
+    color: var(--white);
+    font-family: inherit;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+}
+.lost-form input {
+    height: 60px;
+}
+.lost-form textarea {
+    min-height: 250px;
+    resize: vertical;
+}
+.lost-form input::placeholder,
+.lost-form textarea::placeholder {
+    color: var(--white);
+    opacity: 0.8;
+}
+.lost-form input:focus,
+.lost-form textarea:focus {
+    outline: 2px solid var(--turquoise);
+}
+.lost-form button {
+    border: none;
+    align-self: center;
+    width: 200px;
+}
+
+/* Om os */
+.about-hero .hero-content p {
+    max-width: 650px;
+}
+
+/* Event og aktiviteter */
+.about-events {
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+.about-events h2 {
+    margin-bottom: 15px;
+}
+.about-events > p {
+    margin-bottom: 25px;
+}
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+.event-card {
+    min-height: 250px;
+    background-color: #9BAFB5;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+}
+.event-card h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Arrangementer */
+.arrangements {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    max-width: 1100px;
+    margin-bottom: 100px;
+}
+.arrangement-card {
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.arrangement-card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.arrangement-price {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.new-price {
+    font-size: 16px;
+}
+.rental-time {
+    font-size: 14px;
+    margin-top: 10px;
+}
+.arrangement-list {
+    list-style: none;
+    text-align: left;
+    margin: 35px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.arrangement-list li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 40px;
+}
+.arrangement-list small {
+    display: block;
+    font-size: 12px;
+}
+.arrangement-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+.arrangement-card .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+/* Priser */
+.about-prices {
+    margin-bottom: 70px;
+}
+.about-prices h2 {
+    margin-bottom: 25px;
+}
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+.price-card {
+    background-color: var(--white);
+    border-radius: 15px;
+    text-align: center;
+    padding: 30px 15px;
+}
+.price-icon {
+    width: 60px;
+    height: 60px;
+    color: var(--turquoise);
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.price-card h3 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.price-card p {
+    margin-bottom: 10px;
+}
+.payment-note {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+/* Omklædning */
+.changing-section {
+    margin-bottom: 90px;
+}
+.changing-section h2 {
+    margin-bottom: 15px;
+}
+.changing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+.changing-image {
+    width: 100%;
+    height: 230px;
+    background-color: #9BAFB5;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.changing-info {
+    margin-top: 25px;
+}
+
+/* Sundhed, hygiejne og baderegler */
+.safety-section {
+    margin-bottom: 100px;
+}
+.safety-section h2 {
+    margin-bottom: 30px;
+}
+.safety-accordion {
+    background-color: var(--white);
+    border-radius: 12px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+.safety-accordion summary {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 25px;
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+.safety-accordion summary::-webkit-details-marker {
+    display: none;
+}
+.safety-accordion summary::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-right: 3px solid var(--turquoise);
+    border-bottom: 3px solid var(--turquoise);
+    transform: rotate(45deg);
+    margin-left: auto;
+    margin-right: 20px;
+}
+.safety-accordion[open] summary::after {
+    transform: rotate(225deg);
+}
+.safety-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+.safety-content {
+    padding: 0 25px 25px;
+}
+
+/* Livreddere */
+.lifeguard-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: stretch;
+    margin-bottom: 250px;
+}
+.lifeguard-content {
+    display: flex;
+    flex-direction: column;
+}
+.lifeguard-content h2 {
+    margin-bottom: 15px;
+}
+.lifeguard-content p {
+    margin-bottom: 25px;
+}
+.lifeguard-equipment {
+    min-height: 280px;
+    background-color: #9BAFB5;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+.lifeguard-image {
+    min-height: 480px;
+    background-color: #9BAFB5;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Faciliteter */
+.facilities-hero .hero-content p {
+    max-width: 650px;
+}
+
+/* Bassinet */
+.pool-section {
+    margin-top: 80px;
+    margin-bottom: 90px;
+}
+.pool-section h2 {
+    margin-bottom: 15px;
+}
+.pool-section > p {
+    margin-bottom: 25px;
+}
+.pool-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.pool-image {
+    width: 100%;
+    height: 230px;
+    background-color: #9BAFB5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pool-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    margin-top: 35px;
+}
+.pool-info-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    text-align: center;
+    padding: 25px 15px;
+    min-height: 230px;
+}
+.pool-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 10px;
+    color: var(--turquoise);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pool-info-card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.pool-info-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Øvrige faciliteter */
+.other-facilities {
+    margin-bottom: 90px;
+}
+.other-facilities > h2 {
+    margin-bottom: 25px;
+}
+.sauna-section {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.sauna-content h3,
+.diving-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.sauna-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+.sauna-image {
+    width: 100%;
+    height: 250px;
+    background-color: #9BAFB5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.diving-section {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    align-items: center;
+}
+.diving-image {
+    width: 100%;
+    height: 220px;
+    background-color: #9BAFB5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Redskaber til leg og træning */
+.equipment-section {
+    margin-bottom: 60px;
+}
+.equipment-section h2 {
+    margin-bottom: 15px;
+}
+.equipment-section > p {
+    margin-bottom: 25px;
+}
+.equipment-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.equipment-image {
+    width: 100%;
+    height: 250px;
+    background-color: #9BAFB5;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sikkerhed */
+.facilities-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 180px;
+}
+.facilities-buttons .btn {
+    width: 350px;
+    max-width: 100%;
+}
+
+/* Svømmere */
+.swimmers-hero .hero-content p {
+    max-width: 700px;
+}
+/* Målgrupper */
+.swimmer-groups {
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+.swimmer-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: start;
+    margin-bottom: 40px;
+}
+.swimmer-image {
+    width: 100%;
+    height: 350px;
+    background-color: #9BAFB5;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.swimmer-text h2 {
+    margin-bottom: 15px;
+}
+.swimmer-text p {
+    line-height: 1.5;
+}
+
+/* Vandaktiviteter */
+.water-activities {
+    margin-bottom: 90px;
+}
+.water-activities h2 {
+    margin-bottom: 15px;
+}
+.activities-intro {
+    max-width: 550px;
+    margin-bottom: 40px;
+}
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    width: 85%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.activity-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.activity-image {
+    width: 100%;
+    height: 280px;
+    background-color: #9BAFB5;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.activity-content {
+    padding: 20px;
+    flex: 1;
+}
+.activity-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.activity-content p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Knapper */
+.swimmers-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 100px;
+    max-width: 1000px;
+    margin-bottom: 180px;
+}
+.swimmers-buttons .btn {
+    width: 100%;
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-blue);
+    color: var(--white);
+}
+.footer-wave {
+    height: 250px;
+    background-color: var(--light-blue);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.3fr;
+    align-items: center;
+    gap: 40px;
+    padding: 30px 0;
+}
+.footer-logo {
+    width: 200px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer-contact a,
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 18px;
+}
+.footer-icon {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+}
+.footer-hours h3 {
+    color: var(--turquoise);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.footer-hours table {
+    border-collapse: collapse;
+}
+.footer-hours td {
+    padding: 4px 15px 4px 0;
+}
+.footer-hours td:last-child {
+    font-weight: 700;
+}
+.footer-hours p {
+    margin-top: 10px;
+    line-height: 1.3;
+}
+.footer-bottom {
+    width: 95%;
+    margin: 0 auto;
+    border-top: 1px solid var(--turquoise);
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+}
+
+/* Responsivt design */
+@media (max-width: 1024px) {
+    .nav-links {
+        gap: 20px;
+    }
+    .frontpage-info {
+        grid-template-columns: 1fr;
+    }
+    .opening-hours {
+        margin-top: 0;
+    }
+    .hero {
+        min-height: 450px;
+    }
+    h1 {
+        font-size: 40px;
+    }
+}
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 15px;
+    }
+    h1 {
+        font-size: 32px;
+    }
+    h2 {
+        font-size: 24px;
+    }
+    .hero {
+        min-height: 350px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+    .target-groups {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .target-card {
+        min-height: 200px;
+    }
+    .frontpage-buttons {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 100px;
+    }
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-logo {
+        margin: 0 auto;
+    }
+}
+@media (max-width: 1024px) {
+    .parking-section {
+        gap: 25px;
+    }
+    .contact-grid {
+        gap: 15px;
+    }
+}
+@media (max-width: 768px) {
+    .visit-contact {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    .parking-section {
+        grid-template-columns: 1fr;
+        margin-bottom: 60px;
+    }
+    .parking-image {
+        height: 180px;
+    }
+    .lost-gallery {
+        gap: 15px;
+    }
+    .lost-image {
+        flex-basis: 160px;
+        height: 160px;
+    }
+    .lost-form {
+        width: 100%;
+    }
+    .lost-contact {
+        margin-bottom: 60px;
+    }
+}
+@media (max-width: 1024px) {
+    .event-grid {
+        gap: 25px;
+    }
+    .arrangements {
+        gap: 25px;
+    }
+    .arrangement-card {
+        padding: 25px;
+    }
+    .price-grid {
+        gap: 20px;
+    }
+    .changing-grid {
+        gap: 20px;
+    }
+    .changing-image {
+        height: 180px;
+    }
+    .lifeguard-section {
+        gap: 25px;
+    }
+}
+@media (max-width: 768px) {
+    .about-events {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .event-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .event-card {
+        min-height: 200px;
+    }
+    .arrangements {
+        grid-template-columns: 1fr;
+        margin-bottom: 60px;
+    }
+    .price-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-prices {
+        margin-bottom: 50px;
+    }
+    .changing-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    .changing-image {
+        height: 150px;
+    }
+    .changing-section {
+        margin-bottom: 50px;
+    }
+    .safety-section {
+        margin-bottom: 60px;
+    }
+    .safety-accordion summary {
+        font-size: 20px;
+        padding: 12px 15px;
+        gap: 10px;
+    }
+    .safety-icon {
+        width: 30px;
+        height: 30px;
+    }
+    .lifeguard-section {
+        grid-template-columns: 1fr;
+        margin-bottom: 100px;
+    }
+    .lifeguard-equipment {
+        min-height: 220px;
+    }
+    .lifeguard-image {
+        min-height: 350px;
+    }
+}
