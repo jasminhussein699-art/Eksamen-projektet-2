@@ -3,7 +3,7 @@
 <html lang="da">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <title>Snejbjerg Svømmehal</title>
     <link rel="stylesheet" href="Style.css">
 </head>
@@ -164,74 +164,104 @@
 
 <footer>
 
-    <div class="footer-wave"></div>
+    <div class="footer-wave" aria-hidden="true">
+        <svg viewBox="0 0 1200 240" preserveAspectRatio="none">
 
-    <div class="footer-content container">
+            <!-- Hvid bølge -->
+            <path fill="#FFFFFF"
+                d="M0 95
+                C180 15 300 -5 470 65
+                S720 130 870 65
+                S1080 40 1200 85
+                V240 H0 Z" />
 
-        <div class="footer-logo">
-            Logo
-        </div>
+            <!-- Turkis bølge -->
+            <path fill="#00A8B5"
+                d="M0 145
+                C180 65 300 45 470 115
+                S720 180 870 115
+                S1080 90 1200 135
+                V240 H0 Z" />
 
-        <div class="footer-contact">
+            <!-- Mørkeblå bølge -->
+            <path fill="#073B4C"
+                d="M0 195
+                C180 115 300 95 470 165
+                S720 230 870 165
+                S1080 140 1200 185
+                V240 H0 Z" />
 
-            <a href="tel:+4550206110">
-                <span class="footer-icon"></span>
-                50 20 61 10
-            </a>
-
-            <a href="mailto:SSvømmehal@gmail.com">
-                <span class="footer-icon"></span>
-                SSvømmehal@gmail.com
-            </a>
-
-            <p>
-                <span class="footer-icon"></span>
-                Skolesvinget 3, 7400 Herning
-            </p>
-
-            <a href="#">
-                <span class="footer-icon"></span>
-                Følg os på Facebook
-            </a>
-
-        </div>
-
-        <div class="footer-hours">
-
-            <h3>ÅBNINGSTIDER</h3>
-
-            <table>
-                <tbody>
-                    <tr>
-                        <td>Tirsdag:</td>
-                        <td>18:30 - 20:30</td>
-                    </tr>
-                    <tr>
-                        <td>Onsdag:</td>
-                        <td>20:00 - 22:00</td>
-                    </tr>
-                    <tr>
-                        <td>Lørdag:</td>
-                        <td>09:00 - 11:00</td>
-                    </tr>
-                    <tr>
-                        <td>Søndag:</td>
-                        <td>08:00 - 12:00</td>
-                    </tr>
-                </tbody>
-            </table>
-
-            <p>Lukket i skoleferier og tilhørende weekender/helligdage</p>
-
-        </div>
-
+        </svg>
     </div>
 
-    <div class="footer-bottom">
-        <p>© 2026 Copyright | Nanna, Cecilie og Yasmin | EAMV Herning | Dette site er kun til undervisningsformål</p>
+    <div class="footer-body">
+        <div class="footer-content container">
+
+            <div class="footer-logo">
+                Logo
+            </div>
+
+            <div class="footer-contact">
+
+                <a href="tel:+4550206110">
+                    <span class="footer-icon"></span>
+                    50 20 61 10
+                </a>
+
+                <a href="mailto:SSvømmehal@gmail.com">
+                    <span class="footer-icon"></span>
+                    SSvømmehal@gmail.com
+                </a>
+
+                <p>
+                    <span class="footer-icon"></span>
+                    Skolesvinget 3, 7400 Herning
+                </p>
+
+                <a href="#">
+                    <span class="footer-icon"></span>
+                    Følg os på Facebook
+                </a>
+
+            </div>
+
+            <div class="footer-hours">
+
+                <h3>ÅBNINGSTIDER</h3>
+
+                <table>
+                    <tbody>
+                        <tr>
+                            <td>Tirsdag:</td>
+                            <td>18:30 - 20:30</td>
+                        </tr>
+                        <tr>
+                            <td>Onsdag:</td>
+                            <td>20:00 - 22:00</td>
+                        </tr>
+                        <tr>
+                            <td>Lørdag:</td>
+                            <td>09:00 - 11:00</td>
+                        </tr>
+                        <tr>
+                            <td>Søndag:</td>
+                            <td>08:00 - 12:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Lukket i skoleferier og tilhørende weekender/helligdage</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Copyright | Nanna, Cecilie og Yasmin | EAMV Herning | Dette site er kun til undervisningsformål</p>
+        </div>
+
     </div>
 
 </footer>
-
 </body>
 </html>
