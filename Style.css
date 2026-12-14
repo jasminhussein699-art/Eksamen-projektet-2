@@ -252,6 +252,23 @@ header {
 .job-accordion p {
     padding-top: 15px;
 }
+.community-section {
+    max-width: 700px;
+    margin: 0 auto;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.community-section h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.community-section p {
+    color: #ffffff;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
 .opening-hours {
     background-color: var(--dark-blue);
     color: var(--white);
@@ -697,7 +714,29 @@ header {
 .safety-content {
     padding: 0 25px 25px;
 }
+.bath-rules {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
 
+.bath-rules li {
+    position: relative;
+    padding-left: 60px;
+    margin-bottom: 16px;
+    color: #28536A;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 16px;
+}
+
+.bath-rules li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #00AFC1;
+    font-size: 26px;
+    font-weight: bold;
+}
 /* Livreddere */
 .lifeguard-section {
     display: grid;
