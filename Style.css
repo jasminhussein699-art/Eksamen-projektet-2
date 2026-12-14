@@ -111,11 +111,46 @@ header {
 .nav-links a.active:hover {
     color: var(--turquoise);
 }
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
 .nav-icons {
     display: flex;
+    align-items: center;
     gap: 20px;
 }
 
+.header-search {
+    display: flex;
+    align-items: center;
+}
+
+.header-search-input {
+    width: 90px;
+    padding: 6px 10px;
+    border: 1px solid var(--turquoise);
+    border-radius: 6px;
+    background-color: transparent;
+    color: var(--white);
+    font-family: inherit;
+    font-size: 14px;
+    transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.header-search-input::placeholder {
+    color: var(--light-blue, #90E0EF);
+}
+
+.header-search-input:focus {
+    width: 180px;
+    outline: 2px solid var(--yellow, #FFB703);
+    background-color: rgba(255, 255, 255, 0.1);
+}
 .nav-icons button {
     background: none;
     border: none;
@@ -125,7 +160,7 @@ header {
 .btn {
     display: inline-block;
     padding: 14px 30px;
-    border-radius: 8px;
+    border-radius: 8px; 
     text-align: center;
     font-weight: 700;
 }
@@ -153,7 +188,7 @@ header {
     background-position: center;
     display: flex;
     align-items: center;
-    color: var(--white #ffffff);
+    color: var(--white);
 }
 .hero-content {
     width: 85%;
@@ -295,7 +330,7 @@ header {
     margin-top: 25px;
 }
 .contact-card {
-    background-color: var(--white #ffffff);
+    background-color: var(--white);
     border-radius: 12px;
     padding: 25px 15px;
     text-align: center;
@@ -306,7 +341,7 @@ header {
     width: 65px;
     height: 65px;
     margin: 0 auto 10px;
-    color: var(--turquoise #00A8B5);
+    color: var(--turquoise);
     display: flex;
     align-items: center;
     justify-content: center;
