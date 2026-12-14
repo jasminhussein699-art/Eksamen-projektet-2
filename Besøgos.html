@@ -10,31 +10,35 @@
 
     <!-- Header og navigation -->
 
-    
 <header>
+    <nav class="navbar">
+        <a href="Forside.html" class="logo">
+            Logo
+        </a>
 
-<nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="Besøgos.html" class="active">Besøg os</a></li>
+            <li><a href="omos.html">Om os</a></li>
+            <li><a href="faciliteter.html">Faciliteter</a></li>
+            <li><a href="svømmere.html">Svømmere</a></li>
+        </ul>
 
-    <a href="Forside.html" class="logo">
-        Logo
-    </a>
+        <div class="nav-icons">
+            <form class="header-search" action="soeg.html" method="get">
+                <label for="soeg-felt-besog" class="sr-only">Søg på siden</label>
+                <input
+                    id="soeg-felt-besog"
+                    type="search"
+                    name="q"
+                    class="header-search-input"
+                    placeholder="Søg..."
+                />
+            </form>
 
-    <ul class="nav-links">
-        <li><a href="Besøgos.html" class="active">Besøg os</a></li>
-        <li><a href="omos.html">Om os</a></li>
-        <li><a href="faciliteter.html">Faciliteter</a></li>
-        <li><a href="svømmere.html">Svømmere</a></li>
-    </ul>
-
-    <div class="nav-icons">
-        <button aria-label="Søg">Søg</button>
-        <button aria-label="Tilgængelighed">Ikon</button>
-    </div>
-
-</nav>
-
+            <button type="button" aria-label="Tilgængelighed">Ikon</button>
+        </div>
+    </nav>
 </header>
-
 
     <main>
 

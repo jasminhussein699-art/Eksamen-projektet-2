@@ -14,7 +14,6 @@
     
 <header>
     <nav class="navbar">
-
         <a href="Forside.html" class="logo">
             Logo
         </a>
@@ -27,10 +26,19 @@
         </ul>
 
         <div class="nav-icons">
-            <button aria-label="Søg">Søg</button>
-            <button aria-label="Tilgængelighed">Ikon</button>
-        </div>
+            <form class="header-search" action="soeg.html" method="get">
+                <label for="soeg-felt-besog" class="sr-only">Søg på siden</label>
+                <input
+                    id="soeg-felt-besog"
+                    type="search"
+                    name="q"
+                    class="header-search-input"
+                    placeholder="Søg..."
+                />
+            </form>
 
+            <button type="button" aria-label="Tilgængelighed">Ikon</button>
+        </div>
     </nav>
 </header>
 
