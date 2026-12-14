@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
 
 /* Farver og variabler */
@@ -72,7 +71,6 @@ header {
     background-color: var(--dark-blue);
     color: var(--white);
 }
-
 .navbar {
     display: flex;
     align-items: center;
@@ -102,21 +100,17 @@ header {
     color: var(--white);
 }
 
-/* Hover-effekt - turkis */
 .nav-links a:hover {
     color: var(--turquoise);
 }
 
-/* Aktiv side - gul */
 .nav-links a.active {
     color: var(--yellow);
 }
 
-/* Hover på aktiv side - stadig turkis */
 .nav-links a.active:hover {
     color: var(--turquoise);
 }
-
 .nav-icons {
     display: flex;
     gap: 20px;
@@ -127,7 +121,6 @@ header {
     border: none;
     color: var(--turquoise);
 }
-
 /* Knapper */
 .btn {
     display: inline-block;
@@ -160,7 +153,7 @@ header {
     background-position: center;
     display: flex;
     align-items: center;
-    color: var(--white);
+    color: var(--white #ffffff);
 }
 .hero-content {
     width: 85%;
@@ -302,7 +295,7 @@ header {
     margin-top: 25px;
 }
 .contact-card {
-    background-color: var(--white);
+    background-color: var(--white #ffffff);
     border-radius: 12px;
     padding: 25px 15px;
     text-align: center;
@@ -313,7 +306,7 @@ header {
     width: 65px;
     height: 65px;
     margin: 0 auto 10px;
-    color: var(--turquoise);
+    color: var(--turquoise #00A8B5);
     display: flex;
     align-items: center;
     justify-content: center;
