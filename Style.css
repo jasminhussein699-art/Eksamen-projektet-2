@@ -187,20 +187,43 @@ header {
 
 
 /* Hero */
+
 .hero {
+    position: relative;
     min-height: 550px;
     background-color: #9BAFB5;
-    background-size: cover;
-    background-position: center;
     display: flex;
     align-items: center;
     color: var(--white);
+    overflow: hidden;
+    isolation: isolate;
 }
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: -1;
+}
+
 .hero-content {
+    position: relative;
     width: 85%;
     max-width: 1200px;
     margin: 0 auto;
+    z-index: 1;
 }
+
 .hero-content p {
     margin-top: 10px;
     font-size: 20px;
@@ -315,29 +338,65 @@ header {
     text-align: center;
     line-height: 1.3;
 }
+
 .target-groups {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
+
 .target-card {
+    position: relative;
     min-height: 240px;
-    background-color: #9BAFB5;
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
     color: var(--white);
     text-align: center;
+    text-decoration: none;
+    overflow: hidden;
+    isolation: isolate;
 }
+
+.target-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: -1;
+}
+
 .target-card h3 {
     font-weight: 700;
+    padding: 15px;
 }
+
 .target-card:hover {
     opacity: 0.85;
 }
+
+/* Baggrundsbilleder */
+
+.families {
+    background-image: url("Webp billeder/Stemmningsbilleder webp/pexels-sandramosconi-32928609.webp");
+}
+
+.swimmers {
+    background-image: url("INDSÆT-DIT-MOTIONSBILLEDE.webp");
+}
+
+.visitors {
+    background-image: url("Webp billeder/Stemmningsbilleder webp/pexels-shvetsa-7258035.webp");
+}
+
+.accessibility {
+    background-image: url("Webp billeder/Stemmningsbilleder webp/pexels-shotpot-4047348.webp");
+}
+
 .frontpage-buttons {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
