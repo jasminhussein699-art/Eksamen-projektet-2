@@ -228,8 +228,29 @@ header {
     margin-top: 10px;
     font-size: 20px;
 }
-.hero-image {
-    background-image: url("Wepbilleder/besøgos\ header.webp");
+.visit-hero {
+    background-image: url("Wepbilleder/besøgosheader.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.about-hero{
+      background-image: url("Wepbilleder/Stemningbilleder/omosheader.webp");
+    background-size: cover;
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    min-height: 790px;
+}
+
+.facilities-hero{
+     background-image: url("Wepbilleder/Stemningbilleder/pexels-kindelmedia-7294558.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.swimmers-hero{
+    background-image: url("Wepbilleder/Stemningbilleder/pexels-miguel-guerra-3200843-38642580.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -263,6 +284,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+    object-fit: cover;
 }
 .news-content {
     padding: 20px;
@@ -392,7 +414,7 @@ header {
 }
 
 .swimmers {
-    background-image: url("Wepbilleder/Stemningbilleder/Svømmere\ forside.webp");
+    background-image: url("Wepbilleder/Stemningbilleder/Svømmereforside.webp");
 }
 
 .visitors {
@@ -503,6 +525,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+    object-fit: cover;
 }
 .lost-property {
     margin-bottom: 40px;
@@ -524,6 +547,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+    object-fit: cover;
 }
 .lost-contact {
     margin-bottom: 120px;
@@ -618,6 +642,25 @@ header {
 .event-card h3 {
     font-size: 24px;
     font-weight: 700;
+}
+
+
+/* Baggrundsbilleder til eventkort */
+
+.swim-disco {
+    background-image: url("Wepbilleder/Stemningbilleder/pexels-joanacmf-40356092.webp");
+}
+
+.birthday {
+    background-image: url("Wepbilleder/Stemningbilleder/børnefødselsdag.webp");
+}
+
+.class-event {
+    background-image: url("Wepbilleder/Stemningbilleder/klassefest.webp");
+}
+
+.bachelor-party {
+    background-image: url("Wepbilleder/Stemningbilleder/polterabend.webp");
 }
 
 /* Arrangementer */
@@ -826,34 +869,50 @@ header {
     grid-template-columns: 1fr 1.2fr;
     gap: 50px;
     align-items: stretch;
-    margin-bottom: 250px;
+    margin-bottom: 150px;
 }
+
 .lifeguard-content {
     display: flex;
     flex-direction: column;
 }
+
 .lifeguard-content h2 {
     margin-bottom: 15px;
 }
+
 .lifeguard-content p {
     margin-bottom: 25px;
 }
+
 .lifeguard-equipment {
-    min-height: 280px;
-    background-color: #9BAFB5;
+    height: 280px;
     border-radius: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 1;
+    overflow: hidden;
+    margin-top: auto;
 }
+
 .lifeguard-image {
+    position: relative;
     min-height: 480px;
-    background-color: #9BAFB5;
     border-radius: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    overflow: hidden;
+}
+
+.lifeguard-equipment img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.lifeguard-image img {
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
 }
 
 /* Faciliteter */
@@ -963,10 +1022,18 @@ header {
     height: 220px;
     background-color: #9BAFB5;
     border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    overflow: hidden;
 }
+
+.diving-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 70% center;
+    transform: scale(1.5);
+    transform-origin: right center;
+}
+
 
 /* Redskaber til leg og træning */
 .equipment-section {
@@ -1024,12 +1091,23 @@ header {
     width: 100%;
     height: 350px;
     background-color: #9BAFB5;
-    background-size: cover;
-    background-position: center;
     border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    overflow: hidden;
+}
+
+.swimmer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.visitor-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transform: scale(1.13);
+    transform-origin: center top;
 }
 .swimmer-text h2 {
     margin-bottom: 15px;
@@ -1073,6 +1151,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+    object-fit: cover;
 }
 .activity-content {
     padding: 20px;
