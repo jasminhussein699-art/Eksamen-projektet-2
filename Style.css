@@ -228,6 +228,12 @@ header {
     margin-top: 10px;
     font-size: 20px;
 }
+.hero-image {
+    background-image: url("Wepbilleder/besøgos\ header.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 
 /* Forside */
 .frontpage-info {
@@ -382,7 +388,7 @@ header {
 /* Baggrundsbilleder */
 
 .families {
-    background-image: url("Wepbilleder/Stemningbilleder/pexels-sandramosconi-32928609.jpg");
+    background-image: url("Wepbilleder/Stemningbilleder/pexels-sandramosconi-32928609.webp");
 }
 
 .swimmers {
@@ -390,11 +396,11 @@ header {
 }
 
 .visitors {
-    background-image: url("Webp billeder/Stemmningsbilleder webp/pexels-shvetsa-7258035.webp");
+    background-image: url("Wepbilleder/Stemningbilleder/pexels-shvetsa-7258035.webp");
 }
 
 .accessibility {
-    background-image: url("Webp billeder/Stemmningsbilleder webp/pexels-shotpot-4047348.webp");
+    background-image: url("Wepbilleder/Stemningbilleder/pexels-shotpot-4047348.webp");
 }
 
 .frontpage-buttons {
