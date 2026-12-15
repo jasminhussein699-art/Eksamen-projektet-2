@@ -157,10 +157,14 @@ header {
     outline: 2px solid var(--yellow, #FFB703);
     background-color: rgba(255, 255, 255, 0.1);
 }
-.nav-icons button {
+.nav-icons button,
+.nav-icons a {
     background: none;
     border: none;
     color: var(--turquoise);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 /* Knapper */
 .btn {
@@ -173,7 +177,7 @@ header {
 
 .btn-yellow {
     background-color: var(--yellow);
-    color: var(--dark-blue);
+    color: var(--white);
 }
 
 .btn-blue {
@@ -227,6 +231,14 @@ header {
 .hero-content p {
     margin-top: 10px;
     font-size: 20px;
+}
+/* Stroke og skygge på hero-tekst */
+.hero-content h1,
+.hero-content h3,
+.hero-content p {
+    -webkit-text-stroke: 3.5px var(--dark-blue);
+    paint-order: stroke fill;
+    text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
 }
 .visit-hero {
     background-image: url("Wepbilleder/besøgosheader.webp");
@@ -315,6 +327,7 @@ header {
 .job-accordion summary {
     cursor: pointer;
     font-weight: 700;
+    color: var(--white);
 }
 .job-accordion p {
     padding-top: 15px;
@@ -401,6 +414,11 @@ header {
 .target-card h3 {
     font-weight: 700;
     padding: 15px;
+
+    /* Stroke og skygge på teksten */
+    -webkit-text-stroke: 3.5px var(--dark-blue);
+    paint-order: stroke fill;
+    text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
 }
 
 .target-card:hover {
@@ -423,8 +441,9 @@ header {
 
 .accessibility {
     background-image: url("Wepbilleder/Stemningbilleder/pexels-shotpot-4047348.webp");
+    background-position: center 60%;
+    background-size: cover;
 }
-
 .frontpage-buttons {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -1242,6 +1261,11 @@ footer {
     text-decoration: none;
 }
 
+.footer-contact a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+}
 
 .footer-contact .footer-icon {
     width: 35px;
