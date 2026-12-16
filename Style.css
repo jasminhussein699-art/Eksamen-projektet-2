@@ -646,7 +646,7 @@ header {
 }
 
 .opening-hours-dropdown {
-    background-color: var(--yellow);
+    background-color: var(--dark-blue);
     color: var(--white);
     border-radius: 12px;
     overflow: hidden;
