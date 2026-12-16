@@ -1270,6 +1270,10 @@ header {
     transform: scale(1.13);
     transform-origin: center top;
 }
+
+.swimmer-text{
+    margin-top: 40px;
+}
 .swimmer-text h2 {
     margin-bottom: 15px;
 }
