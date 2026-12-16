@@ -70,6 +70,9 @@ p {
 header {
     background-color: var(--dark-blue);
     color: var(--white);
+    position:sticky;
+    top:0;
+    z-index: 1000;
 }
 .navbar {
     display: flex;
@@ -166,6 +169,7 @@ header {
     align-items: center;
     justify-content: center;
 }
+
 /* Knapper */
 .btn {
     display: inline-block;
@@ -451,6 +455,7 @@ header {
     margin-top: 70px;
     margin-bottom: 200px;
 }
+
 /* Besøg os */
 .visit-hero .hero-content p {
     max-width: 700px;
@@ -623,6 +628,70 @@ header {
     border: none;
     align-self: center;
     width: 200px;
+}
+
+/* Åbningstider */
+
+.opening-hours-section {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.opening-hours-section h2 {
+    margin-bottom: 10px;
+}
+
+.opening-hours-section > p {
+    margin-bottom: 25px;
+}
+
+.opening-hours-dropdown {
+    background-color: var(--yellow);
+    color: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.opening-hours-dropdown summary {
+    padding: 22px 25px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+.opening-hours-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.dropdown-arrow {
+    font-size: 28px;
+    transition: transform 0.3s ease;
+}
+
+.opening-hours-dropdown[open] .dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+.opening-hours-content {
+    padding: 0 25px 25px;
+}
+
+.opening-hours-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    font-size: 17px;
+}
+
+.opening-hours-note {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.85;
 }
 
 /* Om os */
