@@ -1453,13 +1453,9 @@ footer {
 .footer-contact .footer-icon {
     width: 35px;
     height: 35px;
-    min-width: 35px;
-    max-width: 35px;
-    min-height: 35px;
-    max-height: 35px;
-    object-fit: contain;
+    object-fit: contain; /*Bestemmer, hvordan et billede tilpasses.*/
     display: inline-block;
-    flex: 0 0 35px;
+    flex:0 0 20px;
 }
 
 
@@ -1683,46 +1679,53 @@ footer {
     }
 }
 
-/* Burgerknap - skjult som standard */
+/* Burgerknap - skjult på desktop */
 .nav-toggle {
-    display: none !important;
+    display: none;
 }
 
-/* Burgerknap - kun synlig på mobil */
+/* Mobilmenu */
 @media screen and (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+    }
+
     .nav-toggle {
         display: flex !important;
-        align-items: center; /*Justerer elementer på tværs.*/
-        justify-content: center; /*Fordeler elementer vandret.*/
+        align-items: center;
+        justify-content: center;
         background: none;
         border: none;
-        cursor: pointer; /*Bestemmer musemarkørens udseende.*/
+        cursor: pointer;
         padding: 5px;
+        z-index: 1001;
     }
 
     .nav-toggle img {
         width: 35px;
         height: 35px;
     }
-}
-@media screen and (max-width: 768px) {
 
-    /* Skjul navigationsmenuen på mobil */
     .nav-links {
         display: none !important;
     }
 
-    /* Vis menuen, når der trykkes på burgerknappen */
     .nav-links.is-open {
         display: flex !important;
-        flex-direction: column; /*estemmer retningen på elementer.*/
+        flex-direction: column;
         position: absolute;
         top: 100%;
         left: 0;
         width: 100%;
+        box-sizing: border-box;
         background-color: var(--dark-blue);
         padding: 25px 5%;
         gap: 25px;
-        z-index: 1000; /*Bestemmer, hvilket element der ligger øverst.*/
+        z-index: 1000;
     }
 }
