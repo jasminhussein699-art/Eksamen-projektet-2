@@ -889,6 +889,7 @@ header {
 /* Priser */
 .about-prices {
     margin-bottom: 70px;
+    margin-top: 70px;
 }
 .about-prices h2 {
     margin-bottom: 25px;
@@ -925,6 +926,7 @@ header {
     text-align: center;
     font-size: 14px;
     margin-top: 30px;
+
 }
 
 /* Omklædning */
@@ -1639,5 +1641,49 @@ footer {
     }
     .lifeguard-image {
         min-height: 350px;
+    }
+}
+
+/* Burgerknap - skjult som standard */
+.nav-toggle {
+    display: none !important;
+}
+
+/* Burgerknap - kun synlig på mobil */
+@media screen and (max-width: 768px) {
+    .nav-toggle {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 5px;
+    }
+
+    .nav-toggle img {
+        width: 35px;
+        height: 35px;
+    }
+}
+@media screen and (max-width: 768px) {
+
+    /* Skjul navigationsmenuen på mobil */
+    .nav-links {
+        display: none !important;
+    }
+
+    /* Vis menuen, når der trykkes på burgerknappen */
+    .nav-links.is-open {
+        display: flex !important;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--dark-blue);
+        padding: 25px 5%;
+        gap: 25px;
+        z-index: 1000;
     }
 }
