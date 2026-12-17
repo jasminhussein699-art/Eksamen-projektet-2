@@ -99,6 +99,13 @@ header {
     align-items: center;
     justify-content: center;
 }
+
+.logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
 /*placerer navigationslinks vandret med 40px afstand og fjerner punktmarkeringer*/
 .nav-links {
     display: flex;
