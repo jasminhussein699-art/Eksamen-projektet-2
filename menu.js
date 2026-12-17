@@ -1,3 +1,4 @@
+//skrevet med chatgpt
 // Burgermenu
 const menuButton = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');
