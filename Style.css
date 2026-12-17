@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
 
-/* Farver og variabler */
+/* Farver og variabler */ 
+/* definerer hjemmesidens farver som genbrugelige variabler */
 :root {
     --dark-blue: #073B4C;
     --turquoise: #00A8B5;
@@ -10,11 +11,13 @@
 }
 
 /* Grundindstillinger */
+/*nulstiller browserens standardafstande og og beregner elementerens størrelse inklusive padding og border*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+/*definerer hjemmesidens standardskrifttype, baggrund, tekstfarve og skriftstørrelse*/
 body {
     font-family: 'Quicksand', sans-serif;
     background-color: var(--light-blue);
@@ -22,20 +25,24 @@ body {
     font-size: 16px;
     font-weight: 400;
 }
+/*søger for, at billeder flyder deres container og vises som blokelementer*/
 img {
     width: 100%;
     display: block;
 }
+/*fjerner understregning fra links og arver tekstfarven fra det omkringliggende element */
 a {
     text-decoration: none;
     color: inherit;
 }
+/*giver knapper samme skrifttype som resten af hjemmesiden og viser en hånd ved hover*/
 button {
     font-family: inherit;
     cursor: pointer;
 }
 
 /* Typografi */
+/*definerer størrelse og tykkelse på overskrifter*/
 h1 {
     font-size: 48px;
     font-weight: 700;
@@ -52,11 +59,13 @@ h4 {
     font-size: 16px;
     font-weight: 700;
 }
+/*giver brødtteksten en linjeafstand på 1.5 for bedre læsebarhed*/
 p {
     line-height: 1.5;
 }
 
 /* Grid og layout */
+/*container indholdet og begrænser bredden til maksimalt 1200px*/
 .container {
     width: 85%;
     max-width: 1200px;
@@ -66,7 +75,7 @@ p {
 /* Header og navigation */
 
 
-
+/*fastholder navigatonen øverst, når brugeren scroller*/
 header {
     background-color: var(--dark-blue);
     color: var(--white);
@@ -74,6 +83,7 @@ header {
     top:0;
     z-index: 1000;
 }
+/*placerer logo og navigation på samme række med afstand mellem elementerne*/
 .navbar {
     display: flex;
     align-items: center;
@@ -81,7 +91,7 @@ header {
     padding: 15px 4%;
     gap: 20px;
 }
-
+/*giver logoet en fast størrelse og centerer det*/
 .logo {
     width: 100px;
     height: 65px;
@@ -89,7 +99,7 @@ header {
     align-items: center;
     justify-content: center;
 }
-
+/*placerer navigationslinks vandret med 40px afstand og fjerner punktmarkeringer*/
 .nav-links {
     display: flex;
     align-items: center;
@@ -98,11 +108,12 @@ header {
 }
 
 /* Navigation */
+/*definerer linkens farver og teksttykkelse*/
 .nav-links a {
     font-weight: 600;
     color: var(--white);
 }
-
+/*skifter linkfarven til turkis, når musen holdes over linket*/
 .nav-links a:hover {
     color: var(--turquoise);
 }
