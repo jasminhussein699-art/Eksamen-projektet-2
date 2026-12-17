@@ -1,4 +1,4 @@
-
+//skrevet med chatgpt
 const sider = [
     { navn: "Forside", fil: "Forside.html" },
     { navn: "Besøg os", fil: "Besøgos.html" },
