@@ -256,6 +256,7 @@ header {
 .hero-content p {
     -webkit-text-stroke: 3.5px var(--dark-blue);
         text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
+        paint-order: stroke fill;
 }
 .visit-hero {
     background-image: url("Wepbilleder/besøgosheader.webp");
@@ -436,6 +437,7 @@ header {
     /* Stroke og skygge på teksten */
     -webkit-text-stroke: 3.5px var(--dark-blue);
         text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
+        paint-order: stroke fill;
 }
 
 .target-card:hover {
