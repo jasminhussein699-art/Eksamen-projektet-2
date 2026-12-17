@@ -349,7 +349,13 @@ header {
     color: var(--white);
 }
 .job-accordion p {
+    color: var(--white);
     padding-top: 15px;
+}
+
+.job-accordion h2 {
+    color: var(--white);
+    padding-top: 10px;
 }
 .community-section {
     max-width: 700px;
@@ -358,12 +364,12 @@ header {
 }
 
 .community-section h2 {
-    color: #ffffff;
+    color: var(--white);
     margin-bottom: 20px;
 }
 
 .community-section p {
-    color: #ffffff;
+    color: var(--white);
     line-height: 1.7;
     margin-bottom: 15px;
 }
@@ -430,14 +436,14 @@ header {
     z-index: -1;
 }
 
-.target-card h3 {
+.event-card h3 {
     font-weight: 700;
     padding: 15px;
 
-    /* Stroke og skygge på teksten */
-    -webkit-text-stroke: 3.5px var(--dark-blue);
-        text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
-        paint-order: stroke fill;
+    /* Tyndere og pænere stroke */
+    -webkit-text-stroke: 1px var(--dark-blue);
+    text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.6);
+    paint-order: stroke fill;
 }
 
 .target-card:hover {
