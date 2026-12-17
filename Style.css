@@ -1453,9 +1453,13 @@ footer {
 .footer-contact .footer-icon {
     width: 35px;
     height: 35px;
-    object-fit: contain; /*Bestemmer, hvordan et billede tilpasses.*/
+    min-width: 35px;
+    max-width: 35px;
+    min-height: 35px;
+    max-height: 35px;
+    object-fit: contain;
     display: inline-block;
-    flex:0 0 20px;
+    flex: 0 0 35px;
 }
 
 
