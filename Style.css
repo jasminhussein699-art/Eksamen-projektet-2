@@ -249,11 +249,11 @@ header {
 }
 /* Stroke og skygge på hero-tekst */
 .hero-content h1,
+.hero-content h2,
 .hero-content h3,
 .hero-content p {
     -webkit-text-stroke: 3.5px var(--dark-blue);
-    paint-order: stroke fill;
-    text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
+        text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
 }
 .visit-hero {
     background-image: url("Wepbilleder/besøgosheader.webp");
@@ -432,8 +432,7 @@ header {
 
     /* Stroke og skygge på teksten */
     -webkit-text-stroke: 3.5px var(--dark-blue);
-    paint-order: stroke fill;
-    text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
+        text-shadow: 3px 4px 5px rgba(0, 0, 0, 0.7);
 }
 
 .target-card:hover {
